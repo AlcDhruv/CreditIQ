@@ -50,11 +50,25 @@ The UI reads the CSV, maps the label column to `DEFAULT`, drops the `ID` column,
 
 ## Screenshots
 
-- `Screenshots/Dashboard.png` — main dataset dashboard and charts
-- `Screenshots/Dataset_Uploaded.png` — uploaded dataset and raw data view
-- `Screenshots/Train_and_Evaluate.png` — model training and performance results
-- `Screenshots/Model_Insights.png` — feature and metric insights
-- `Screenshots/Single_Product_analysis.png` — single customer prediction UI
+### Main dashboard
+
+![Dashboard](Screenshots/Dashboard.png)
+
+### Dataset uploaded
+
+![Dataset Uploaded](Screenshots/Dataset_Uploaded.png)
+
+### Training and evaluation
+
+![Train and Evaluate](Screenshots/Train_and_Evaluate.png)
+
+### Model insights
+
+![Model Insights](Screenshots/Model_Insights.png)
+
+### Single customer prediction
+
+![Single Product Analysis](Screenshots/Single_Product_analysis.png)
 
 ## Usage
 
